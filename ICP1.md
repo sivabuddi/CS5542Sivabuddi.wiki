@@ -26,6 +26,7 @@
 
 **5. Regression**
 ![](https://github.com/sivabuddi/CS5542Sivabuddi/blob/master/ICP1/Images/Regression.png)
+![](https://github.com/sivabuddi/CS5542Sivabuddi/blob/master/ICP1/Images/Conclusion.png)
 
 **6. Standard Deviation, Mean**
 ![](https://github.com/sivabuddi/CS5542Sivabuddi/blob/master/ICP1/Images/StandarDeviation.png)
