@@ -12,6 +12,7 @@
 **Solution:** https://github.com/sivabuddi/CS5542Sivabuddi/blob/master/ICP1/ICP1_BigData.ipynb
 
 **1. Mounting the Google Drive**
+![](https://github.com/sivabuddi/CS5542Sivabuddi/blob/master/ICP1/Images/Mountting.png)
 
 
 
